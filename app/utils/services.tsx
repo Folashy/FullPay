@@ -2,7 +2,7 @@ import Image from "next/image";
 import Airtel from "@/public/logos/airtel.svg";
 import MTN from "@/public/logos/mtn.svg";
 import GLO from "@/public/logos/glo.svg";
-import NineMobile from "@/public/logos/nineMobile.svg";
+import NineMobile from "@/public/logos/NineMobile.svg";
 import Smile from "@/public/logos/smile.svg";
 import Spectranet from "@/public/logos/spectranet.svg";
 import DSTV from "@/public/logos/DSTV.svg";

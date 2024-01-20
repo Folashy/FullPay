@@ -11,7 +11,7 @@ import FullIcon from "@/public/icons/Money-2.svg";
 import Version2 from "@/public/icons/Version-2.svg";
 import Version3 from "@/public/icons/Version-4.svg";
 import Version4 from "@/public/icons/Color-4.svg";
-import Wide from "@/public/icons/Wide.svg";
+import Wide from "@/public/icons/wide.svg";
 import Image from "next/image";
 import Line from "@/public/icons/Line.svg";
 import Circle from "@/public/icons/circle.svg";
