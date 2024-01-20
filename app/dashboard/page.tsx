@@ -14,11 +14,11 @@ const Dashboard = () => {
   const firstName = Cookies.get("mpay_firstname");
 
   return (
-    <div className="mt-4">
+    <div>
+    {/* <div className="mt-4">
       <div className="w-full text-left px-0">
       <h1 className="text-xl md:text-desktopHeading2 font-desktopWeight w-full">
         <span className="text-primary">Welcome </span><span className="text-[#0160A2]">back, </span>
-        {/* <span className="text-[#0284C6]">p</span> */}
         <span className="text-[#02BCFF]">{firstName}</span>
       </h1>
         </div>
@@ -38,6 +38,7 @@ const Dashboard = () => {
           setShowBalance={setShowBalance} 
           showBalance = {showBalance} />
         </div>
+    </div> */}
     </div>
   )
 }
