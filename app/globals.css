@@ -1,0 +1,38 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+@import url('https://v1.fontapi.ir/css/SFProDisplay:400;500;700');
+
+:root {
+  --foreground-rgb: 0, 0, 0;
+  --background-start-rgb: 214, 219, 220;
+  --background-end-rgb: 255, 255, 255;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --foreground-rgb: 255, 255, 255;
+  }
+}
+
+body {
+  font-family: SFProDisplay, sans-serif;
+  margin: 0;
+}
+/* YourComponent.module.css or your custom styles file */
+/* In your CSS or styles file */
+.angled-card-1 {
+  transform: rotate(-5deg); /* Adjust the rotation angle as needed */
+}
+
+.angled-card-2 {
+  transform: rotate(2deg); /* Adjust the rotation angle as needed */
+}
+
+.angled-card-3 {
+  transform: rotate(5deg); /* Adjust the rotation angle as needed */
+}
+
+.angled-card-4 {
+  transform: rotate(-3deg); /* Adjust the rotation angle as needed */
+}
