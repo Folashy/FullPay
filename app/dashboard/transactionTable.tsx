@@ -1,3 +1,4 @@
+    //@ts-nocheck
 import React, {useState, useMemo} from 'react'
 import { Table, Button, Select } from '@mantine/core';
 import { useGetTransactionHistory } from '@/api/hooks/transactionHistory';

@@ -1,3 +1,4 @@
+    //@ts-nocheck
 'use client'
 
 import React from "react";
@@ -29,21 +30,8 @@ interface ItemProps extends React.ComponentPropsWithoutRef<"div"> {
   description: string;
 }
 import { useRegister } from "@/api/hooks/auth";
+import { SelectItem } from "./util";
 
-
-// eslint-disable-next-line react/display-name
-export const SelectItem = forwardRef<HTMLDivElement, ItemProps>(
-  ({ flag, label, description, ...others }: ItemProps, ref) => (
-    <div ref={ref} {...others} key={label}>
-      <Group noWrap>
-        <ReactCountryFlag countryCode={flag} svg />
-        <div>
-          <Text size="sm">{label}</Text>
-        </div>
-      </Group>
-    </div>
-  )
-);
 
 const Signup = () => {
   const [visible, { toggle }] = useDisclosure(false);

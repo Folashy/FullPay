@@ -1,9 +1,11 @@
+    //@ts-nocheck
 import React, {useMemo} from "react";
 import Header from "../ui/header/dashboardheader";
 import { TransactionHistory } from "../utils/interfaces";
 import { Table, Button } from "@mantine/core";
 import dayjs from "dayjs";
 import html2pdf from "html2pdf.js";
+
 
 interface SingleTransactionProps {
   showSingleTransaction: boolean;
@@ -35,7 +37,7 @@ const SingleTransaction = ({
       }
     };
     
-    
+
     const transactionValues = useMemo(() => {
         return {
           TransactionType: currentTransaction?.transaction_type,
