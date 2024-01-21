@@ -123,7 +123,7 @@ export default function Home() {
                 <div className=" text-center mt-12 w-full">
                     <h1 className="text-4xl md:text-5xl lg:text-7xl font-desktopWeight">
                         <span className="bg-gradient-to-r from-[#002262]  to-[#00bbff] bg-clip-text text-transparent">
-                            Mabilla Easy Pay: Your Gateway to
+                            Winioc Design: Your Gateway to
                         </span>
                         <TypewriterText sentences={sentences} />
                     </h1>
